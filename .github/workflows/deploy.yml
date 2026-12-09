@@ -15,7 +15,11 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  comprobar:
+    uses: ./.github/workflows/notebooks.yml
+
   construir:
+    needs: comprobar
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

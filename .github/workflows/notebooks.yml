@@ -1,0 +1,31 @@
+name: Check notebooks
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  notebooks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Register the Jupyter kernel
+        run: python -m ipykernel install --user --name python3
+
+      # Fails on saved errors, never-executed cells and notebooks that no longer run.
+      - name: Check notebooks
+        run: python scripts/check_notebooks.py

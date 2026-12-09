@@ -1,48 +1,46 @@
 # Install Qiskit
 
-- **Reference:** https://medium.com/@harini.hapuarachchi/a-beginners-guide-to-qiskit-1-0-c8e3e854d732 
+The notebooks in this repository are tested with the exact versions listed in [`requirements.txt`](https://github.com/vthot4/Quantum_Computing_notes/blob/main/requirements.txt) (Python 3.12). Qiskit changes its API between releases, so installing the pinned versions avoids errors such as the removed `qiskit.ignis` module or `QuantumCircuit.c_if`.
 
-
-## Linux (Ubuntu)
-
-```bash
-#!/bin/bash
-
-# Update the package list from the system repository
-sudo apt update
-
-# Install updates, patches, etc.
-sudo apt upgrade -y
-
-# Check if Python 3 is installed
-python3 -V
-if [ $? -ne 0 ]; then
-    echo "Python 3 is not installed. Installing Python 3..."
-    sudo apt install python3-pip -y
-fi
-
-# Create a virtual environment
-python3 -m venv q2025
-
-# Activate the virtual environment
-source q2025/bin/activate
-
-# Install Qiskit and other necessary packages
-pip install qiskit
-pip install qiskit_ibm_runtime
-pip install qiskit[visualization]
-pip install jupyter
-pip install qiskit_aer
-pip install matplotlib
-pip install pylatexenc
-pip install qiskit-transpiler-service
-
-echo "Installation completed."
-
-```
-Save this script in a file called install_qiskit.sh and make sure to give it execution permissions:
+## 1. Get the code
 
 ```bash
-chmod +x install_qiskit.sh
-./install_qiskit.sh 
+git clone https://github.com/vthot4/Quantum_Computing_notes.git
+cd Quantum_Computing_notes
 ```
+
+## 2. Create a virtual environment and install the dependencies
+
+### Linux (Ubuntu) and macOS
+
+On Ubuntu, make sure Python's venv module is available first: `sudo apt install python3-venv`.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### Windows (PowerShell)
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+## 3. Open the notebooks
+
+```bash
+jupyter lab
+```
+
+Choose the `.venv` Python as the kernel and open any file in `notebooks/`.
+
+## Optional: real hardware
+
+Running on IBM Quantum devices additionally needs `pip install qiskit-ibm-runtime`. None of the notebooks require it: they all run on local simulators.
+
+## Reference
+
+- <https://quantum.cloud.ibm.com/docs/en/qiskit/install-qiskit>
