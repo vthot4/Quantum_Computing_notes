@@ -56,7 +56,7 @@ flowchart TD
 | 16 | [Running on IBM Quantum Devices](../notebooks/ibm_quantum_devices.ipynb) | transpiling, primitives, noisy runs, and the lines to change for real hardware | steps 4, 15 |
 | 17 | [Quantum Computing and Complexity](complexity.md) | what speedups are real, and what they are relative to | steps 12-16 |
 
-Throughout, the [Glossary](glossary.md) defines the terms and [Install Qiskit](install_qiskit.md) explains how to set up the environment (or use the *Open in Colab* button of each notebook).
+Throughout, the [Glossary](glossary.md) defines the terms and [Install Qiskit](install_qiskit.md) explains how to set up the environment (or use the *Open in Colab* button of each notebook). [Qiskit Algorithms: Simple Examples](../notebooks/qiskit_algorithms.ipynb) is a short overview notebook with the SWAP test and pointers to the algorithms above.
 
 ## Shorter routes
 
