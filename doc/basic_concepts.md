@@ -19,7 +19,7 @@ A qubit in $\alpha|0\rangle + \beta|1\rangle$ is in a *superposition*, but it ca
 - $0$ with probability $|\alpha|^2$ and $1$ with probability $|\beta|^2$ (the **Born rule**),
 - and the state **collapses** to the outcome: a second measurement of the same qubit repeats it.
 
-So a single run yields one random bit. Probabilities are estimated by repeating the circuit many times (*shots*) and collecting counts.
+So a single run yields one random bit. Probabilities are estimated by repeating the circuit many times (*shots*) and collecting counts. The formal statement is in [The Postulates of Quantum Mechanics](postulates.md); terms are collected in the [Glossary](glossary.md).
 
 ## The Bloch sphere
 
@@ -43,7 +43,7 @@ Some multi-qubit states cannot be written as a product of single-qubit states. T
 
 $$|\Phi^+\rangle = \tfrac{1}{\sqrt{2}}\left(|00\rangle + |11\rangle\right)$$
 
-is the standard example: each qubit alone gives random results, but the two results always agree. Entanglement is a resource for teleportation, superdense coding and many algorithms. It does **not** allow faster-than-light communication.
+is the standard example: each qubit alone gives random results, but the two results always agree. Entanglement is a resource for teleportation, superdense coding and many algorithms. It does **not** allow faster-than-light communication. More in [Entanglement](entanglement.md), and the violation of Bell's inequality is simulated in [Entanglement and the CHSH Inequality](../notebooks/chsh_bell_inequality.ipynb).
 
 ## Gates and circuits
 
@@ -82,7 +82,7 @@ Quantum computers are not simply "faster computers": the speedups come from spec
 
 ## Noise
 
-Real devices are noisy: gates are imperfect and qubits decohere, pushing pure states toward the interior of the Bloch sphere. This limits circuit depth today and motivates error mitigation and error correction. A depolarizing-noise simulation is in [The Bloch sphere](../notebooks/bloch_sphere.ipynb).
+Real devices are noisy: gates are imperfect and qubits decohere, pushing pure states toward the interior of the Bloch sphere (the mixed states of [Density Matrices](density_matrix.md)). This limits circuit depth today and motivates error mitigation and error correction. A depolarizing-noise simulation is in [The Bloch sphere](../notebooks/bloch_sphere.ipynb).
 
 ## Where to go next
 

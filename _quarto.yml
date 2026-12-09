@@ -4,6 +4,10 @@ project:
   render:
     - index.qmd
     - doc/basic_concepts.md
+    - doc/density_matrix.md
+    - doc/entanglement.md
+    - doc/glossary.md
+    - doc/postulates.md
     - doc/install_qiskit.md
     - doc/linear_algebra_quantum_computing.md
     - notebooks/*.ipynb
@@ -20,13 +24,18 @@ website:
       - section: "Theory"
         contents:
           - doc/basic_concepts.md
+          - doc/postulates.md
+          - doc/density_matrix.md
+          - doc/entanglement.md
           - doc/linear_algebra_quantum_computing.md
+          - doc/glossary.md
           - doc/install_qiskit.md
       - section: "Foundations"
         contents:
           - notebooks/complex_arithmetic.ipynb
           - notebooks/linear_algebra.ipynb
           - notebooks/bloch_sphere.ipynb
+          - notebooks/chsh_bell_inequality.ipynb
       - section: "Qiskit and algorithms"
         contents:
           - notebooks/qubits_gates_circuits.ipynb

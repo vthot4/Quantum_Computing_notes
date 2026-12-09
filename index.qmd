@@ -9,7 +9,11 @@ Source code: [vthot4/Quantum_Computing_notes](https://github.com/vthot4/Quantum_
 ## Theory
 
 - [Basic Concepts](doc/basic_concepts.md)
+- [The Postulates of Quantum Mechanics](doc/postulates.md)
+- [Density Matrices](doc/density_matrix.md)
+- [Entanglement](doc/entanglement.md)
 - [Linear Algebra Theory](doc/linear_algebra_quantum_computing.md)
+- [Glossary](doc/glossary.md)
 - [Install Qiskit](doc/install_qiskit.md)
 
 ## Foundations
@@ -17,6 +21,7 @@ Source code: [vthot4/Quantum_Computing_notes](https://github.com/vthot4/Quantum_
 - [Complex Arithmetic](notebooks/complex_arithmetic.ipynb)
 - [Linear Algebra](notebooks/linear_algebra.ipynb)
 - [The Bloch Sphere](notebooks/bloch_sphere.ipynb)
+- [Entanglement and the CHSH Inequality](notebooks/chsh_bell_inequality.ipynb)
 
 ## Qiskit and algorithms
 
