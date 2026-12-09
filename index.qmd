@@ -25,6 +25,7 @@ Source code: [vthot4/Quantum_Computing_notes](https://github.com/vthot4/Quantum_
 - [The Deutsch Algorithm](notebooks/deutsch_algorithm.ipynb)
 - [Grover's Algorithm](notebooks/grovers_algorithm.ipynb)
 - [Simon's Algorithm](notebooks/simons_algorithm.ipynb)
+- [The Quantum Fourier Transform and Phase Estimation](notebooks/qft_phase_estimation.ipynb)
 
 ## Sources
 
