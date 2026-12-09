@@ -2,6 +2,8 @@
 
 This document provides a comprehensive overview of the linear algebra concepts necessary for understanding quantum computing. We'll explore these concepts with clear explanations and examples to build a solid foundation for quantum computing studies.
 
+**Hands-on companions:** [Complex Arithmetic](../notebooks/complex_arithmetic.ipynb) and [Linear Algebra](../notebooks/linear_algebra.ipynb) run these ideas in NumPy. **Next:** [The Postulates of Quantum Mechanics](postulates.md) and [Density Matrices](density_matrix.md). Terms are collected in the [Glossary](glossary.md).
+
 ## Table of Contents
 1. [Complex Numbers](#complex-numbers)
 2. [Vectors and Vector Spaces](#vectors-and-vector-spaces)
