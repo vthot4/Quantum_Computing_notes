@@ -76,14 +76,15 @@ There is no unitary that copies an arbitrary unknown state, $|\psi\rangle|0\rang
 | Bernstein–Vazirani | hidden bit string $s$ in $f(x)=s\cdot x$ | 1 vs $n$ | [Bernstein–Vazirani](../notebooks/deutsch_jozsa_bernstein_vazirani.ipynb) |
 | Simon | hidden XOR mask | $O(n)$ vs exponential | [Simon](../notebooks/simons_algorithm.ipynb) |
 | Grover | unstructured search | $O(\sqrt{N})$ vs $O(N)$ | [Grover](../notebooks/grovers_algorithm.ipynb) |
+| Counting, amplitude estimation | number of solutions, success probability to precision $\varepsilon$ | $O(1/\varepsilon)$ vs $O(1/\varepsilon^2)$ | [Quantum counting](../notebooks/quantum_counting.ipynb) |
 | Shor | integer factoring | polynomial vs best known super-polynomial | [Shor](../notebooks/shors_algorithm.ipynb) |
 
 Quantum computers are not simply "faster computers": the speedups come from specific problem structure, and for most tasks there is none.
 
 ## Noise
 
-Real devices are noisy: gates are imperfect and qubits decohere, pushing pure states toward the interior of the Bloch sphere (the mixed states of [Density Matrices](density_matrix.md)). This limits circuit depth today and motivates error mitigation and error correction. A depolarizing-noise simulation is in [The Bloch sphere](../notebooks/bloch_sphere.ipynb).
+Real devices are noisy: gates are imperfect and qubits decohere, pushing pure states toward the interior of the Bloch sphere (the mixed states of [Density Matrices](density_matrix.md)). This limits circuit depth today and motivates error mitigation and error correction, treated in [Quantum Error Correction](error_correction.md) and in the notebook [Noise and Quantum Error Correction](../notebooks/error_correction_noise.ipynb). A depolarizing-noise simulation is also in [The Bloch sphere](../notebooks/bloch_sphere.ipynb).
 
 ## Where to go next
 
-The sources listed on the [home page](../index.qmd) cover these topics in depth; Nielsen & Chuang, *Quantum Computation and Quantum Information* (Cambridge University Press, 2010), is the standard reference.
+Start with the [Learning Path](learning_path.qmd) for a suggested order. The sources listed on the [home page](../index.qmd) cover these topics in depth; Nielsen & Chuang, *Quantum Computation and Quantum Information* (Cambridge University Press, 2010), is the standard reference. For what the speedups above really mean, see [Quantum Computing and Complexity](complexity.md).

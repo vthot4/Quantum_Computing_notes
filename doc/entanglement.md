@@ -50,8 +50,8 @@ The notebook [Entanglement and the CHSH Inequality](../notebooks/chsh_bell_inequ
 
 | Protocol | What entanglement provides |
 |---|---|
-| Teleportation | moves an unknown qubit state using a Bell pair and two classical bits ([Qiskit algorithms](../notebooks/qiskit_algorithms.ipynb), [Bloch sphere](../notebooks/bloch_sphere.ipynb)) |
-| Superdense coding | sends two classical bits by transmitting one qubit of a shared Bell pair |
+| Teleportation | moves an unknown qubit state using a Bell pair and two classical bits ([Quantum Communication](../notebooks/quantum_communication.ipynb), [Bloch sphere](../notebooks/bloch_sphere.ipynb)) |
+| Superdense coding | sends two classical bits by transmitting one qubit of a shared Bell pair ([Quantum Communication](../notebooks/quantum_communication.ipynb)) |
 | Quantum key distribution (E91) | uses the violation of Bell's inequality to certify a secret key |
 | Quantum algorithms | most speedups rely on entangled intermediate states, as in [Shor's algorithm](../notebooks/shors_algorithm.ipynb) |
 

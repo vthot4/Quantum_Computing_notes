@@ -5,6 +5,9 @@ project:
     - index.qmd
     - doc/basic_concepts.md
     - doc/density_matrix.md
+    - doc/complexity.md
+    - doc/error_correction.md
+    - doc/learning_path.qmd
     - doc/entanglement.md
     - doc/glossary.md
     - doc/postulates.md
@@ -23,10 +26,13 @@ website:
       - index.qmd
       - section: "Theory"
         contents:
+          - doc/learning_path.qmd
           - doc/basic_concepts.md
           - doc/postulates.md
           - doc/density_matrix.md
           - doc/entanglement.md
+          - doc/error_correction.md
+          - doc/complexity.md
           - doc/linear_algebra_quantum_computing.md
           - doc/glossary.md
           - doc/install_qiskit.md
@@ -46,6 +52,12 @@ website:
           - notebooks/simons_algorithm.ipynb
           - notebooks/qft_phase_estimation.ipynb
           - notebooks/shors_algorithm.ipynb
+          - notebooks/quantum_counting.ipynb
+      - section: "Protocols, noise and hybrid methods"
+        contents:
+          - notebooks/quantum_communication.ipynb
+          - notebooks/error_correction_noise.ipynb
+          - notebooks/variational_algorithms.ipynb
 
   page-footer:
     left: "Code: MIT. Text and notebooks: CC BY 4.0."

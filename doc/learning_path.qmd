@@ -1,0 +1,61 @@
+# Learning Path
+
+The notes can be read in any order, but they build on each other. The diagram shows what depends on what (an arrow means "read this first"); the table gives a suggested order with a one-line summary. Documents are theory pages, notebooks are runnable (and have exercises with solutions).
+
+```{mermaid}
+flowchart TD
+  CA[Complex Arithmetic] --> LA[Linear Algebra]
+  LA --> BASIC[Basics of qubits, gates, circuits]
+  BC[Basic Concepts] --> BASIC
+  BASIC --> POST[Postulates]
+  BASIC --> BLOCH[The Bloch Sphere]
+  POST --> DM[Density Matrices]
+  DM --> BLOCH
+  DM --> ENT[Entanglement]
+  ENT --> CHSH[CHSH notebook]
+  ENT --> COMM[Quantum Communication]
+  BASIC --> DEU[Deutsch]
+  DEU --> DJBV[Deutsch-Jozsa and Bernstein-Vazirani]
+  DJBV --> SIMON[Simon]
+  DJBV --> GROVER[Grover]
+  BASIC --> QFT[QFT and Phase Estimation]
+  SIMON --> SHOR[Shor]
+  QFT --> SHOR
+  GROVER --> COUNT[Quantum Counting]
+  QFT --> COUNT
+  POST --> VQE[Variational Algorithms]
+  DM --> QEC[Noise and Error Correction]
+  GROVER --> QEC
+  SHOR --> CPLX[Complexity]
+  COUNT --> CPLX
+  QEC --> CPLX
+```
+
+## Suggested order
+
+| Step | Read | What you get | Needs |
+|---:|---|---|---|
+| 1 | [Basic Concepts](basic_concepts.md) | the whole picture in a few pages | nothing |
+| 2 | [Complex Arithmetic](../notebooks/complex_arithmetic.ipynb) | complex numbers, phases, interference | school algebra |
+| 3 | [Linear Algebra](../notebooks/linear_algebra.ipynb) and its [theory page](linear_algebra_quantum_computing.md) | vectors, matrices, tensor products | step 2 |
+| 4 | [Basics of qubits, gates, and circuits](../notebooks/qubits_gates_circuits.ipynb) | your first circuits in Qiskit | steps 1-3 |
+| 5 | [The Postulates of Quantum Mechanics](postulates.md) | state, evolution, measurement, composite systems | step 4 |
+| 6 | [Density Matrices](density_matrix.md) and [The Bloch Sphere](../notebooks/bloch_sphere.ipynb) | mixed states, noise, tomography | step 5 |
+| 7 | [Entanglement](entanglement.md) and [the CHSH notebook](../notebooks/chsh_bell_inequality.ipynb) | Bell states, Bell's inequality | step 6 |
+| 8 | [Quantum Communication](../notebooks/quantum_communication.ipynb) | teleportation, superdense coding | step 7 |
+| 9 | [Deutsch](../notebooks/deutsch_algorithm.ipynb), then [Deutsch–Jozsa and Bernstein–Vazirani](../notebooks/deutsch_jozsa_bernstein_vazirani.ipynb) | oracles and phase kickback | step 4 |
+| 10 | [Simon](../notebooks/simons_algorithm.ipynb) and [Grover](../notebooks/grovers_algorithm.ipynb) | exponential and quadratic speedups | step 9 |
+| 11 | [QFT and Phase Estimation](../notebooks/qft_phase_estimation.ipynb) | the main subroutine of the big algorithms | step 4 |
+| 12 | [Shor](../notebooks/shors_algorithm.ipynb) | factoring | steps 10-11 |
+| 13 | [Quantum Counting and Amplitude Estimation](../notebooks/quantum_counting.ipynb) | Grover meets phase estimation | steps 10-11 |
+| 14 | [Variational Algorithms](../notebooks/variational_algorithms.ipynb) | VQE and QAOA, hybrid methods for near-term hardware | step 5 |
+| 15 | [Noise and Error Correction](../notebooks/error_correction_noise.ipynb) and [the theory page](error_correction.md) | why devices fail and how codes help | steps 6, 10 |
+| 16 | [Quantum Computing and Complexity](complexity.md) | what speedups are real, and what they are relative to | steps 12-15 |
+
+Throughout, the [Glossary](glossary.md) defines the terms and [Install Qiskit](install_qiskit.md) explains how to set up the environment (or use the *Open in Colab* button of each notebook).
+
+## Shorter routes
+
+- **Just the algorithms:** 1, 4, 9, 10, 11, 12.
+- **Foundations first (maths and physics):** 2, 3, 5, 6, 7.
+- **Hardware and practice:** 4, 14, 15, 6.

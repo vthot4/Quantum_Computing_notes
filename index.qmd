@@ -8,10 +8,13 @@ Source code: [vthot4/Quantum_Computing_notes](https://github.com/vthot4/Quantum_
 
 ## Theory
 
+- [Learning Path](doc/learning_path.qmd)
 - [Basic Concepts](doc/basic_concepts.md)
 - [The Postulates of Quantum Mechanics](doc/postulates.md)
 - [Density Matrices](doc/density_matrix.md)
 - [Entanglement](doc/entanglement.md)
+- [Quantum Error Correction](doc/error_correction.md)
+- [Quantum Computing and Complexity](doc/complexity.md)
 - [Linear Algebra Theory](doc/linear_algebra_quantum_computing.md)
 - [Glossary](doc/glossary.md)
 - [Install Qiskit](doc/install_qiskit.md)
@@ -33,6 +36,13 @@ Source code: [vthot4/Quantum_Computing_notes](https://github.com/vthot4/Quantum_
 - [Simon's Algorithm](notebooks/simons_algorithm.ipynb)
 - [The Quantum Fourier Transform and Phase Estimation](notebooks/qft_phase_estimation.ipynb)
 - [Shor's Algorithm](notebooks/shors_algorithm.ipynb)
+- [Quantum Counting and Amplitude Estimation](notebooks/quantum_counting.ipynb)
+
+## Protocols, noise and hybrid methods
+
+- [Quantum Communication: Teleportation and Superdense Coding](notebooks/quantum_communication.ipynb)
+- [Noise and Quantum Error Correction](notebooks/error_correction_noise.ipynb)
+- [Variational Algorithms: VQE and QAOA](notebooks/variational_algorithms.ipynb)
 
 ## Sources
 
