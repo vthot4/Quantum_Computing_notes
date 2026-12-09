@@ -2,7 +2,7 @@
 title: "Quantum Computing notes"
 ---
 
-A collection of notebooks based on the Qiskit documentation. They are my way to explore, practice and deepen my understanding of quantum computing. I am not an expert: the goal is to work through the examples, improve them where possible and gradually get better. It is a work in progress, and I hope it is also useful to others learning alongside me.
+A collection of notebooks and notes on quantum computing, with the examples written in Qiskit. They are my way to explore, practice and deepen my understanding of quantum computing. I am not an expert: the goal is to work through the examples, improve them where possible and gradually get better. It is a work in progress, and I hope it is also useful to others learning alongside me.
 
 Source code: [vthot4/Quantum_Computing_notes](https://github.com/vthot4/Quantum_Computing_notes).
 

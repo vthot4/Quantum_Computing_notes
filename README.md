@@ -2,7 +2,7 @@
 
 ### 👉 [vthot4.github.io/Quantum_Computing_notes](https://vthot4.github.io/Quantum_Computing_notes/)
 
-Notebooks and notes on quantum computing, based on the Qiskit documentation. They are my way to explore, practice and deepen my understanding of the subject. I am not an expert: the goal is to work through the examples, improve them where possible and gradually get better. It is a work in progress, and I hope it is also useful to others learning alongside me.
+Notebooks and notes on quantum computing, with the examples written in Qiskit. They are my way to explore, practice and deepen my understanding of the subject. I am not an expert: the goal is to work through the examples, improve them where possible and gradually get better. It is a work in progress, and I hope it is also useful to others learning alongside me.
 
 The table of contents and the list of sources live on the [website](https://vthot4.github.io/Quantum_Computing_notes/) (source: [`index.qmd`](index.qmd)).
 
@@ -38,4 +38,4 @@ More details (Windows, macOS, real hardware) in [`doc/install_qiskit.md`](doc/in
 
 - **Code** (the scripts in `scripts/`, the CI workflows and configuration): [MIT](LICENSE).
 - **Text, figures and notebooks**: [Creative Commons Attribution 4.0](LICENSE-CONTENT) (CC BY 4.0).
-- Parts of the material are based on the [Qiskit documentation](https://quantum.cloud.ibm.com/docs) and on IBM Quantum Learning (the documentation's code is Apache-2.0 and its text is CC BY-SA 4.0), and on the books and papers listed in the sources of the [website](https://vthot4.github.io/Quantum_Computing_notes/) and in the references of each notebook. Third-party material that is adapted here stays subject to its original license terms.
+- The text is written in my own words. The ideas and algorithms follow the books, papers and documentation listed in the sources of the [website](https://vthot4.github.io/Quantum_Computing_notes/) and in the references of each notebook, in particular the [Qiskit documentation](https://quantum.cloud.ibm.com/docs) (its code is Apache-2.0 and its text CC BY-SA 4.0) and IBM Quantum Learning. The code uses the public Qiskit API. If you find text that should be credited or removed, please open an issue.
