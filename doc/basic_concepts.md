@@ -75,7 +75,7 @@ There is no unitary that copies an arbitrary unknown state, $|\psi\rangle|0\rang
 | Deutsch(-Jozsa) | constant or balanced function | 1 vs 2 (Deutsch); 1 vs $2^{n-1}+1$ (Deutsch–Jozsa, deterministic) | [Deutsch](../notebooks/deutsch_algorithm.ipynb) |
 | Simon | hidden XOR mask | $O(n)$ vs exponential | [Simon](../notebooks/simons_algorithm.ipynb) |
 | Grover | unstructured search | $O(\sqrt{N})$ vs $O(N)$ | [Grover](../notebooks/grovers_algorithm.ipynb) |
-| Shor | integer factoring | polynomial vs best known super-polynomial | not covered yet |
+| Shor | integer factoring | polynomial vs best known super-polynomial | [Shor](../notebooks/shors_algorithm.ipynb) |
 
 Quantum computers are not simply "faster computers": the speedups come from specific problem structure, and for most tasks there is none.
 

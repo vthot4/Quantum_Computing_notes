@@ -35,6 +35,7 @@ website:
           - notebooks/grovers_algorithm.ipynb
           - notebooks/simons_algorithm.ipynb
           - notebooks/qft_phase_estimation.ipynb
+          - notebooks/shors_algorithm.ipynb
 
 lang: en
 
