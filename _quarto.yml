@@ -47,6 +47,10 @@ website:
           - notebooks/qft_phase_estimation.ipynb
           - notebooks/shors_algorithm.ipynb
 
+  page-footer:
+    left: "Code: MIT. Text and notebooks: CC BY 4.0."
+    right: "Built with [Quarto](https://quarto.org)."
+
 lang: en
 
 # Notebooks are published with their saved outputs: Qiskit is not run when building the site.

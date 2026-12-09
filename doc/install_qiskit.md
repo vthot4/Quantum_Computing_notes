@@ -37,6 +37,10 @@ jupyter lab
 
 Choose the `.venv` Python as the kernel and open any file in `notebooks/`.
 
+## Optional: Google Colab
+
+No installation is needed: every notebook has an *Open in Colab* badge. Its first cell installs the pinned Qiskit packages from [`requirements-qiskit.txt`](https://github.com/vthot4/Quantum_Computing_notes/blob/main/requirements-qiskit.txt) when it detects Colab (numpy and matplotlib are already there).
+
 ## Optional: real hardware
 
 Running on IBM Quantum devices additionally needs `pip install qiskit-ibm-runtime`. None of the notebooks require it: they all run on local simulators.

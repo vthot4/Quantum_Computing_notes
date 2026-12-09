@@ -13,6 +13,8 @@ The table of contents and the list of sources live on the [website](https://vtho
 | `doc/` | Theory notes (Markdown) |
 | `notebooks/` | Jupyter notebooks, published with their saved outputs |
 | `scripts/` | Maintenance scripts |
+| `requirements.txt`, `requirements-qiskit.txt` | Pinned dependencies (all of them / only the Qiskit packages, used by Colab) |
+| `LICENSE`, `LICENSE-CONTENT` | MIT (code) and CC BY 4.0 (text and notebooks) |
 | `index.qmd`, `_quarto.yml` | Website home page and configuration |
 
 ## Run the notebooks
@@ -24,10 +26,16 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-More details (Windows, macOS, real hardware) in [`doc/install_qiskit.md`](doc/install_qiskit.md).
+More details (Windows, macOS, real hardware) in [`doc/install_qiskit.md`](doc/install_qiskit.md). Every notebook also has an *Open in Colab* badge; on Colab it installs the Qiskit packages from [`requirements-qiskit.txt`](requirements-qiskit.txt) by itself.
 
 ## Maintenance
 
 - `python scripts/check_notebooks.py` runs every notebook from scratch and fails on errors, on code cells without saved output, or on saved errors (`--static` only checks the saved outputs). CI runs it on every push and pull request, and a failure blocks the deploy.
 - `python scripts/shrink_notebook_images.py` reduces the PNG figures embedded in the notebooks. Run it after re-executing a notebook.
 - `quarto render` builds the site into `_site/`. It does not execute the notebooks: Qiskit is not run when publishing, the saved outputs are used. `.github/workflows/deploy.yml` publishes it to GitHub Pages from `main`.
+
+## License and attribution
+
+- **Code** (the scripts in `scripts/`, the CI workflows and configuration): [MIT](LICENSE).
+- **Text, figures and notebooks**: [Creative Commons Attribution 4.0](LICENSE-CONTENT) (CC BY 4.0).
+- Parts of the material are based on the [Qiskit documentation](https://quantum.cloud.ibm.com/docs) and on IBM Quantum Learning (the documentation's code is Apache-2.0 and its text is CC BY-SA 4.0), and on the books and papers listed in the sources of the [website](https://vthot4.github.io/Quantum_Computing_notes/) and in the references of each notebook. Third-party material that is adapted here stays subject to its original license terms.
