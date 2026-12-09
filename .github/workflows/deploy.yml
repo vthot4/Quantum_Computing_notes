@@ -1,4 +1,4 @@
-name: Publicar en GitHub Pages
+name: Publish to GitHub Pages
 
 on:
   push:
@@ -15,18 +15,18 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  comprobar:
+  check:
     uses: ./.github/workflows/notebooks.yml
 
-  construir:
-    needs: comprobar
+  build:
+    needs: check
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
       - uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Generar el sitio
+      - name: Build the site
         run: quarto render
 
       - uses: actions/configure-pages@v5
@@ -35,12 +35,12 @@ jobs:
         with:
           path: _site
 
-  desplegar:
-    needs: construir
+  deploy:
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - id: despliegue
+      - id: deployment
         uses: actions/deploy-pages@v4
