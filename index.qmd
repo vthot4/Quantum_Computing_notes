@@ -43,6 +43,7 @@ Source code: [vthot4/Quantum_Computing_notes](https://github.com/vthot4/Quantum_
 - [Quantum Communication: Teleportation and Superdense Coding](notebooks/quantum_communication.ipynb)
 - [Noise and Quantum Error Correction](notebooks/error_correction_noise.ipynb)
 - [Variational Algorithms: VQE and QAOA](notebooks/variational_algorithms.ipynb)
+- [Running on IBM Quantum Devices](notebooks/ibm_quantum_devices.ipynb)
 
 ## Sources
 

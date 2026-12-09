@@ -8,6 +8,8 @@ Short definitions of the terms used across the notes, with a pointer to where ea
 
 **Ansatz.** The parameterized circuit family used by variational algorithms to prepare trial states. See [Variational Algorithms](../notebooks/variational_algorithms.ipynb).
 
+**Backend.** The device, real or simulated, on which circuits run. A fake backend is a snapshot of a real device (connectivity, gates, error rates) that runs through a noisy simulator. See [Running on IBM Quantum Devices](../notebooks/ibm_quantum_devices.ipynb).
+
 **Basis state.** One of the standard states $|0\rangle, |1\rangle$ of a qubit, or $|x\rangle$ for $x\in\{0,1\}^n$ for $n$ qubits (the *computational basis*).
 
 **Bell state.** One of the four maximally entangled two-qubit states, such as $(|00\rangle + |11\rangle)/\sqrt2$. See [Entanglement](entanglement.md).
@@ -29,6 +31,8 @@ Short definitions of the terms used across the notes, with a pointer to where ea
 **Controlled gate.** A gate applied to a target qubit only when a control qubit is $|1\rangle$ (CNOT, controlled phase, ...).
 
 **Counts.** The histogram of measurement results over many runs (*shots*) of a circuit.
+
+**Coupling map.** The list of qubit pairs of a device on which a two-qubit gate can act directly. See [Running on IBM Quantum Devices](../notebooks/ibm_quantum_devices.ipynb).
 
 **Decoherence.** The loss of coherence of a qubit through interaction with its environment. See [Density Matrices](density_matrix.md).
 
@@ -54,6 +58,8 @@ Short definitions of the terms used across the notes, with a pointer to where ea
 
 **Hermitian.** A matrix equal to its conjugate transpose. Observables and density matrices are Hermitian. See [Linear Algebra Theory](linear_algebra_quantum_computing.md).
 
+**ISA circuit.** A circuit written only with the native gates of a device and only on connected qubit pairs, ready to run. See [Running on IBM Quantum Devices](../notebooks/ibm_quantum_devices.ipynb).
+
 **Little-endian.** The bit order used by Qiskit: qubit 0 is the least significant bit, and a printed bit string lists the highest qubit first.
 
 **Logical qubit.** A qubit stored in the code space of several physical qubits, protected against some errors. See [Quantum Error Correction](error_correction.md).
@@ -75,6 +81,8 @@ Short definitions of the terms used across the notes, with a pointer to where ea
 **Phase estimation (QPE).** The algorithm that estimates the eigenphase $\theta$ of a unitary. See [The Quantum Fourier Transform and Phase Estimation](../notebooks/qft_phase_estimation.ipynb).
 
 **Phase kickback.** When a controlled operation acts on an eigenstate of the target, the eigenvalue appears as a phase on the control. The basis of phase estimation and of the oracle algorithms.
+
+**Primitive.** The Qiskit interface to run circuits on a device: the Sampler returns measured bit strings and the Estimator returns expectation values. See [Running on IBM Quantum Devices](../notebooks/ibm_quantum_devices.ipynb).
 
 **Pure state.** A state described by a single state vector; a density matrix with purity 1.
 
@@ -105,6 +113,8 @@ Short definitions of the terms used across the notes, with a pointer to where ea
 **Tensor product.** The operation that builds the joint state space of several systems. See [Postulates](postulates.md).
 
 **Tomography.** Reconstructing a state from measurement results in several bases. See [The Bloch Sphere](../notebooks/bloch_sphere.ipynb).
+
+**Transpilation.** Rewriting an abstract circuit into the native gates and the connectivity of a particular device, optimizing it on the way. See [Running on IBM Quantum Devices](../notebooks/ibm_quantum_devices.ipynb).
 
 **Unitary.** A matrix $U$ with $U^\dagger U = I$. Quantum gates are unitary, so they are reversible.
 

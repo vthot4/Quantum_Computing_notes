@@ -58,6 +58,7 @@ website:
           - notebooks/quantum_communication.ipynb
           - notebooks/error_correction_noise.ipynb
           - notebooks/variational_algorithms.ipynb
+          - notebooks/ibm_quantum_devices.ipynb
 
   page-footer:
     left: "Code: MIT. Text and notebooks: CC BY 4.0."

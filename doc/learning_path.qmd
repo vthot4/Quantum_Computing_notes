@@ -29,6 +29,9 @@ flowchart TD
   SHOR --> CPLX[Complexity]
   COUNT --> CPLX
   QEC --> CPLX
+  QEC --> HW[Running on IBM Quantum Devices]
+  BASIC --> HW
+  HW --> CPLX
 ```
 
 ## Suggested order
@@ -50,7 +53,8 @@ flowchart TD
 | 13 | [Quantum Counting and Amplitude Estimation](../notebooks/quantum_counting.ipynb) | Grover meets phase estimation | steps 10-11 |
 | 14 | [Variational Algorithms](../notebooks/variational_algorithms.ipynb) | VQE and QAOA, hybrid methods for near-term hardware | step 5 |
 | 15 | [Noise and Error Correction](../notebooks/error_correction_noise.ipynb) and [the theory page](error_correction.md) | why devices fail and how codes help | steps 6, 10 |
-| 16 | [Quantum Computing and Complexity](complexity.md) | what speedups are real, and what they are relative to | steps 12-15 |
+| 16 | [Running on IBM Quantum Devices](../notebooks/ibm_quantum_devices.ipynb) | transpiling, primitives, noisy runs, and the lines to change for real hardware | steps 4, 15 |
+| 17 | [Quantum Computing and Complexity](complexity.md) | what speedups are real, and what they are relative to | steps 12-16 |
 
 Throughout, the [Glossary](glossary.md) defines the terms and [Install Qiskit](install_qiskit.md) explains how to set up the environment (or use the *Open in Colab* button of each notebook).
 
@@ -58,4 +62,4 @@ Throughout, the [Glossary](glossary.md) defines the terms and [Install Qiskit](i
 
 - **Just the algorithms:** 1, 4, 9, 10, 11, 12.
 - **Foundations first (maths and physics):** 2, 3, 5, 6, 7.
-- **Hardware and practice:** 4, 14, 15, 6.
+- **Hardware and practice:** 4, 14, 15, 16, 6.
