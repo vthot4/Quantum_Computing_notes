@@ -2,6 +2,7 @@
 #   pip install -r requirements.txt
 -r requirements-qiskit.txt
 numpy==2.5.5
+scipy==1.18.1
 matplotlib==3.11.2
 sympy==1.14.0
 jupyter==1.1.1
