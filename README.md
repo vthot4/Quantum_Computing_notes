@@ -33,7 +33,7 @@ More details (Windows, macOS, real hardware) in [`doc/install_qiskit.md`](doc/in
 - `python scripts/check_notebooks.py` runs every notebook from scratch and fails on errors, on code cells without saved output, or on saved errors (`--static` only checks the saved outputs). CI runs it on every push and pull request, and a failure blocks the deploy.
 - `python scripts/shrink_notebook_images.py` reduces the PNG figures embedded in the notebooks. Run it after re-executing a notebook.
 - `quarto render` builds the site into `_site/`. It does not execute the notebooks: Qiskit is not run when publishing, the saved outputs are used. `.github/workflows/deploy.yml` publishes it to GitHub Pages from `main`.
-- **Adding a notebook:** start from the structure of the existing ones (title, *Open in Colab* badge and hidden install cell, objectives and prerequisites, content, summary, three exercises with folded solutions that `assert` their result, references). Run `scripts/check_notebooks.py` on it and `scripts/shrink_notebook_images.py`, then add it to `index.qmd`, `_quarto.yml` (sidebar), `doc/learning_path.qmd` and the glossary if it introduces new terms.
+- **Adding a notebook:** start from the structure of the existing ones (title, *Open in Colab* badge and hidden install cell, objectives and prerequisites, content, summary, three exercises with folded solutions that `assert` their result, references). Run `scripts/check_notebooks.py` on it and `scripts/shrink_notebook_images.py`, then add it to `index.qmd`, `_quarto.yml` (sidebar), `doc/learning_path.qmd` (a box in the inline SVG diagram and a row in the table) and the glossary if it introduces new terms.
 
 ## License and attribution
 

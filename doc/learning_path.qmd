@@ -1,37 +1,69 @@
 # Learning Path
 
-The notes can be read in any order, but they build on each other. The diagram shows what depends on what (an arrow means "read this first"); the table gives a suggested order with a one-line summary. Documents are theory pages, notebooks are runnable (and have exercises with solutions).
+The notes can be read in any order, but they build on each other. The diagram shows a suggested reading order (an arrow means "read this first", and every box links to its page); the table below gives the same order with a one-line summary and the exact prerequisites. Documents are theory pages, notebooks are runnable (and have exercises with solutions).
 
-```{mermaid}
-flowchart TD
-  CA[Complex Arithmetic] --> LA[Linear Algebra]
-  LA --> BASIC[Basics of qubits, gates, circuits]
-  BC[Basic Concepts] --> BASIC
-  BASIC --> POST[Postulates]
-  BASIC --> BLOCH[The Bloch Sphere]
-  POST --> DM[Density Matrices]
-  DM --> BLOCH
-  DM --> ENT[Entanglement]
-  ENT --> CHSH[CHSH notebook]
-  ENT --> COMM[Quantum Communication]
-  BASIC --> DEU[Deutsch]
-  DEU --> DJBV[Deutsch-Jozsa and Bernstein-Vazirani]
-  DJBV --> SIMON[Simon]
-  DJBV --> GROVER[Grover]
-  BASIC --> QFT[QFT and Phase Estimation]
-  SIMON --> SHOR[Shor]
-  QFT --> SHOR
-  GROVER --> COUNT[Quantum Counting]
-  QFT --> COUNT
-  POST --> VQE[Variational Algorithms]
-  DM --> QEC[Noise and Error Correction]
-  GROVER --> QEC
-  SHOR --> CPLX[Complexity]
-  COUNT --> CPLX
-  QEC --> CPLX
-  QEC --> HW[Running on IBM Quantum Devices]
-  BASIC --> HW
-  HW --> CPLX
+```{=html}
+<svg class="lp" viewBox="0 0 760 830" role="img" aria-label="Suggested reading order of the notes; each box links to its page" style="width:100%;max-width:760px;height:auto;display:block;margin:1.2rem auto">
+<title>Suggested reading order of the notes</title>
+<style>
+.lp a{text-decoration:none}
+.lp .box{fill:var(--bs-body-bg,#fff);stroke:var(--bs-primary,#0d6efd);stroke-width:1.5}
+.lp a:hover .box{fill:var(--bs-primary-bg-subtle,#e7f1ff)}
+.lp .t{fill:var(--bs-body-color,#212529);font-size:16px;font-family:inherit}
+.lp .stage{fill:var(--bs-secondary-color,#6c757d);font-size:13px;font-weight:600;letter-spacing:.06em;font-family:inherit}
+.lp .lane{fill:var(--bs-primary,#0d6efd);font-size:15px;font-weight:700;letter-spacing:.06em;font-family:inherit}
+.lp .edge{stroke:var(--bs-secondary-color,#6c757d);stroke-width:1.6}
+.lp .frame{fill:none;stroke:var(--bs-border-color,#dee2e6);stroke-width:1.5;stroke-dasharray:5 4}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="var(--bs-secondary-color,#6c757d)"/></marker></defs>
+<text class="stage" x="20" y="16">1 · MATHEMATICS</text>
+<a href="../notebooks/complex_arithmetic.html" target="_top"><rect class="box" x="20" y="26" width="230" height="44" rx="8"/><text class="t" x="135.0" y="53.0" text-anchor="middle">Complex Arithmetic</text></a>
+<a href="../notebooks/linear_algebra.html" target="_top"><rect class="box" x="265" y="26" width="230" height="44" rx="8"/><text class="t" x="380.0" y="53.0" text-anchor="middle">Linear Algebra</text></a>
+<a href="basic_concepts.html" target="_top"><rect class="box" x="510" y="26" width="230" height="44" rx="8"/><text class="t" x="625.0" y="53.0" text-anchor="middle">Basic Concepts</text></a>
+<text class="stage" x="20" y="148">2 · FIRST CIRCUITS</text>
+<line class="edge" x1="135" y1="70" x2="270" y2="116" marker-end="url(#arr)"/>
+<line class="edge" x1="380" y1="70" x2="380" y2="116" marker-end="url(#arr)"/>
+<line class="edge" x1="625" y1="70" x2="490" y2="116" marker-end="url(#arr)"/>
+<a href="../notebooks/qubits_gates_circuits.html" target="_top"><rect class="box" x="210" y="118" width="340" height="44" rx="8"/><text class="t" x="380.0" y="145.0" text-anchor="middle">Qubits, Gates and Circuits</text></a>
+<text class="lane" x="20" y="208">3 · THEORY</text>
+<text class="lane" x="395" y="208">ALGORITHMS</text>
+<line class="edge" x1="330" y1="162" x2="192" y2="216" marker-end="url(#arr)"/>
+<line class="edge" x1="430" y1="162" x2="567" y2="216" marker-end="url(#arr)"/>
+<a href="postulates.html" target="_top"><rect class="box" x="20" y="218" width="345" height="44" rx="8"/><text class="t" x="192.5" y="245.0" text-anchor="middle">Postulates</text></a>
+<a href="density_matrix.html" target="_top"><rect class="box" x="20" y="278" width="345" height="44" rx="8"/><text class="t" x="192.5" y="305.0" text-anchor="middle">Density Matrices</text></a>
+<line class="edge" x1="192" y1="262" x2="192" y2="276" marker-end="url(#arr)"/>
+<a href="../notebooks/bloch_sphere.html" target="_top"><rect class="box" x="20" y="338" width="345" height="44" rx="8"/><text class="t" x="192.5" y="365.0" text-anchor="middle">The Bloch Sphere</text></a>
+<line class="edge" x1="192" y1="322" x2="192" y2="336" marker-end="url(#arr)"/>
+<a href="entanglement.html" target="_top"><rect class="box" x="20" y="398" width="345" height="44" rx="8"/><text class="t" x="192.5" y="425.0" text-anchor="middle">Entanglement</text></a>
+<line class="edge" x1="192" y1="382" x2="192" y2="396" marker-end="url(#arr)"/>
+<a href="../notebooks/chsh_bell_inequality.html" target="_top"><rect class="box" x="20" y="458" width="345" height="44" rx="8"/><text class="t" x="192.5" y="485.0" text-anchor="middle">CHSH and Bell Inequality</text></a>
+<line class="edge" x1="192" y1="442" x2="192" y2="456" marker-end="url(#arr)"/>
+<a href="../notebooks/quantum_communication.html" target="_top"><rect class="box" x="20" y="518" width="345" height="44" rx="8"/><text class="t" x="192.5" y="545.0" text-anchor="middle">Quantum Communication</text></a>
+<line class="edge" x1="192" y1="502" x2="192" y2="516" marker-end="url(#arr)"/>
+<a href="../notebooks/deutsch_algorithm.html" target="_top"><rect class="box" x="395" y="218" width="345" height="44" rx="8"/><text class="t" x="567.5" y="245.0" text-anchor="middle">Deutsch's Algorithm</text></a>
+<a href="../notebooks/deutsch_jozsa_bernstein_vazirani.html" target="_top"><rect class="box" x="395" y="278" width="345" height="44" rx="8"/><text class="t" x="567.5" y="305.0" text-anchor="middle">Deutsch–Jozsa, Bernstein–Vazirani</text></a>
+<line class="edge" x1="567" y1="262" x2="567" y2="276" marker-end="url(#arr)"/>
+<a href="../notebooks/simons_algorithm.html" target="_top"><rect class="box" x="395" y="338" width="345" height="44" rx="8"/><text class="t" x="567.5" y="365.0" text-anchor="middle">Simon's Algorithm</text></a>
+<line class="edge" x1="567" y1="322" x2="567" y2="336" marker-end="url(#arr)"/>
+<a href="../notebooks/grovers_algorithm.html" target="_top"><rect class="box" x="395" y="398" width="345" height="44" rx="8"/><text class="t" x="567.5" y="425.0" text-anchor="middle">Grover's Algorithm</text></a>
+<line class="edge" x1="567" y1="382" x2="567" y2="396" marker-end="url(#arr)"/>
+<a href="../notebooks/qft_phase_estimation.html" target="_top"><rect class="box" x="395" y="458" width="345" height="44" rx="8"/><text class="t" x="567.5" y="485.0" text-anchor="middle">QFT and Phase Estimation</text></a>
+<line class="edge" x1="567" y1="442" x2="567" y2="456" marker-end="url(#arr)"/>
+<a href="../notebooks/shors_algorithm.html" target="_top"><rect class="box" x="395" y="518" width="345" height="44" rx="8"/><text class="t" x="567.5" y="545.0" text-anchor="middle">Shor's Algorithm</text></a>
+<line class="edge" x1="567" y1="502" x2="567" y2="516" marker-end="url(#arr)"/>
+<a href="../notebooks/quantum_counting.html" target="_top"><rect class="box" x="395" y="578" width="345" height="44" rx="8"/><text class="t" x="567.5" y="605.0" text-anchor="middle">Quantum Counting</text></a>
+<line class="edge" x1="567" y1="562" x2="567" y2="576" marker-end="url(#arr)"/>
+<rect class="frame" x="10" y="652" width="740" height="88" rx="10"/>
+<text class="stage" x="22" y="672">4 · PRACTICE AND HARDWARE</text>
+<line class="edge" x1="192" y1="562" x2="192" y2="650" marker-end="url(#arr)"/>
+<line class="edge" x1="567" y1="622" x2="567" y2="650" marker-end="url(#arr)"/>
+<a href="../notebooks/variational_algorithms.html" target="_top"><rect class="box" x="22" y="682" width="230" height="44" rx="8"/><text class="t" x="137.0" y="709.0" text-anchor="middle">Variational Algorithms</text></a>
+<a href="../notebooks/error_correction_noise.html" target="_top"><rect class="box" x="260" y="682" width="230" height="44" rx="8"/><text class="t" x="375.0" y="709.0" text-anchor="middle">Noise and Error Correction</text></a>
+<a href="../notebooks/ibm_quantum_devices.html" target="_top"><rect class="box" x="498" y="682" width="230" height="44" rx="8"/><text class="t" x="613.0" y="709.0" text-anchor="middle">IBM Quantum Devices</text></a>
+<text class="stage" x="20" y="802">5 · BIG PICTURE</text>
+<line class="edge" x1="380" y1="740" x2="380" y2="774" marker-end="url(#arr)"/>
+<a href="complexity.html" target="_top"><rect class="box" x="210" y="776" width="340" height="44" rx="8"/><text class="t" x="380.0" y="803.0" text-anchor="middle">Quantum Computing and Complexity</text></a>
+</svg>
 ```
 
 ## Suggested order
