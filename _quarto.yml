@@ -32,6 +32,7 @@ website:
           - notebooks/qubits_gates_circuits.ipynb
           - notebooks/qiskit_algorithms.ipynb
           - notebooks/deutsch_algorithm.ipynb
+          - notebooks/deutsch_jozsa_bernstein_vazirani.ipynb
           - notebooks/grovers_algorithm.ipynb
           - notebooks/simons_algorithm.ipynb
           - notebooks/qft_phase_estimation.ipynb

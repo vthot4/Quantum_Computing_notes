@@ -23,6 +23,7 @@ Source code: [vthot4/Quantum_Computing_notes](https://github.com/vthot4/Quantum_
 - [Basics of qubits, gates, and circuits](notebooks/qubits_gates_circuits.ipynb)
 - [Qiskit Algorithms: Simple Examples](notebooks/qiskit_algorithms.ipynb)
 - [The Deutsch Algorithm](notebooks/deutsch_algorithm.ipynb)
+- [The Deutsch–Jozsa and Bernstein–Vazirani Algorithms](notebooks/deutsch_jozsa_bernstein_vazirani.ipynb)
 - [Grover's Algorithm](notebooks/grovers_algorithm.ipynb)
 - [Simon's Algorithm](notebooks/simons_algorithm.ipynb)
 - [The Quantum Fourier Transform and Phase Estimation](notebooks/qft_phase_estimation.ipynb)

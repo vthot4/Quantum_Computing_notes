@@ -72,7 +72,8 @@ There is no unitary that copies an arbitrary unknown state, $|\psi\rangle|0\rang
 
 | Algorithm | Problem | Quantum vs classical queries | Notebook |
 |-----------|---------|------------------------------|----------|
-| Deutsch(-Jozsa) | constant or balanced function | 1 vs 2 (Deutsch); 1 vs $2^{n-1}+1$ (Deutsch–Jozsa, deterministic) | [Deutsch](../notebooks/deutsch_algorithm.ipynb) |
+| Deutsch(-Jozsa) | constant or balanced function | 1 vs 2 (Deutsch); 1 vs $2^{n-1}+1$ (Deutsch–Jozsa, deterministic) | [Deutsch](../notebooks/deutsch_algorithm.ipynb), [Deutsch–Jozsa](../notebooks/deutsch_jozsa_bernstein_vazirani.ipynb) |
+| Bernstein–Vazirani | hidden bit string $s$ in $f(x)=s\cdot x$ | 1 vs $n$ | [Bernstein–Vazirani](../notebooks/deutsch_jozsa_bernstein_vazirani.ipynb) |
 | Simon | hidden XOR mask | $O(n)$ vs exponential | [Simon](../notebooks/simons_algorithm.ipynb) |
 | Grover | unstructured search | $O(\sqrt{N})$ vs $O(N)$ | [Grover](../notebooks/grovers_algorithm.ipynb) |
 | Shor | integer factoring | polynomial vs best known super-polynomial | [Shor](../notebooks/shors_algorithm.ipynb) |
